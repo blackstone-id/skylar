@@ -166,6 +166,7 @@ a { color: inherit; text-decoration: none; }
   border-bottom: 1px solid rgba(10, 14, 39, 0.06);
 }
 .mobile-menu a.btn { border: none; text-align: center; margin-top: 14px; }
+.mobile-menu a.btn-solid { color: #fff; }
 
 /* ===================== HERO ===================== */
 .hero {
@@ -409,8 +410,8 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 600px) {
   :root { --gutter: 22px; --header-h: 88px; }
   .hero { padding: 90px 0 100px; }
-  .brand-sub { display: none; }
   .brand-name { font-size: 1.25rem; }
+  .brand-sub { font-size: 0.68rem; }
   .stats-grid { grid-template-columns: 1fr; gap: 40px; }
   .col-grid { grid-template-columns: 1fr; }
   .city-grid { grid-template-columns: 1fr; }
