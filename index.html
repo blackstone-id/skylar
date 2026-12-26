@@ -2,319 +2,331 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Skylar Kapital — Private Investment &amp; Family Office Group</title>
-  <meta name="description" content="Skylar Kapital is a Private Investment and Family Office investing in private equity, venture capital, real assets, equities and hedge funds. A 100-year mission, achieving the remarkable." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skylar Kapital | Private Investment &amp; Family Office Group</title>
+  <meta name="description" content="Skylar Kapital is the private investment arm and family office of Skylar Group, managing a proprietary alternative investment portfolio in Indonesia and Southeast Asia." />
+  <link rel="canonical" href="https://www.skylarkapital.com/" />
+  <meta name="theme-color" content="#05001e" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.skylarkapital.com/" />
+  <meta property="og:title" content="Skylar Kapital | Private Investment &amp; Family Office Group" />
+  <meta property="og:description" content="100-year Mission, Achieving the Remarkable." />
+  <meta property="og:image" content="https://www.skylarkapital.com/assets/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+  <link rel="preload" href="assets/fonts/libre-caslon-display.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip" href="#house">Skip to content</a>
 
-  <!-- ===================== HEADER ===================== -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Skylar Kapital home">
-        <span class="brand-mark">
-          <img src="assets/skylarlogo.png" alt="" />
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">SKYLAR</span>
-          <span class="brand-sub">Private Investment &amp; Family Office Group</span>
-        </span>
-      </a>
-
-      <nav class="main-nav" aria-label="Primary">
-        <a href="#family-office">Family Office.</a>
-        <a href="#strategies">Strategies and Funds.</a>
-      </nav>
-
-      <div class="header-actions">
-        <a class="btn btn-solid" href="#contacts">Request an Introduction</a>
-        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile menu -->
-    <div class="mobile-menu" id="mobileMenu" hidden>
-      <a href="#family-office">Family Office.</a>
-      <a href="#strategies">Strategies and Funds.</a>
+  <header class="top" id="header">
+    <a class="top__logo" href="#top"><img src="assets/img/logo.svg" width="560" height="116" alt="Skylar Kapital, home" /></a>
+    <nav class="top__nav" aria-label="Primary">
+      <a href="#family-office">Family Office</a>
+      <a href="#strategies">Strategies &amp; Funds</a>
       <a href="#global">Global Network</a>
-      <a href="#contacts">Key Contacts</a>
-      <a class="btn btn-solid" href="#contacts">Request an Introduction</a>
-    </div>
+      <a href="#contacts">Request an Introduction</a>
+    </nav>
+    <button class="top__menu" id="menuOpen" type="button" aria-haspopup="dialog">Menu</button>
   </header>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="hero">
-    <div class="container">
-      <h1 class="hero-title">
-        <span class="line-dark">100-year Mission,</span>
-        <span class="line-muted">Achieving the Remarkable.</span>
-      </h1>
+  <dialog class="menu" id="menu" aria-label="Menu">
+    <div class="menu__bar">
+      <img src="assets/img/logo.svg" width="560" height="116" alt="Skylar Kapital" />
+      <button id="menuClose" type="button">Close</button>
     </div>
-  </section>
+    <nav aria-label="Menu">
+      <a href="#house">About</a>
+      <a href="#family-office">Family Office</a>
+      <a href="#strategies">Strategies &amp; Funds</a>
+      <a href="#global">Global Network</a>
+      <a href="#contacts">Key Contacts</a>
+    </nav>
+    <a class="menu__mail" href="mailto:info@skylarkapital.com">info@skylarkapital.com</a>
+  </dialog>
 
-  <!-- ===================== FAMILY OFFICE INTRO ===================== -->
-  <section class="intro">
-    <div class="container intro-grid">
-      <div class="intro-crest">
-        <img src="assets/skylarlogo.png" alt="Skylar Kapital crest" />
-      </div>
-      <div class="intro-copy">
-        <h2>Skylar Family Office.</h2>
-        <p>
-          Skylar Kapital (“<strong>SKYLAR</strong>”) is a Private Investment and Family Office that invests in private
-          equity, venture capital, real assets, equities, and hedge funds. We have a 100-year mission,
-          built on serving our client families for generations to come, achieving the remarkable.
-        </p>
-        <p>
-          Skylar also provides advisory services to companies in which we invest, mainly focused on
-          financial and operational restructurings, corporate turnarounds and fund raising.
-        </p>
-        <a class="btn btn-outline" href="#">Download company information</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== HERO PHOTO BAND ===================== -->
-  <div class="photo-band" role="img" aria-label="Infinity pool overlooking the ocean"></div>
-
-  <!-- ===================== STATS ===================== -->
-  <section class="stats">
-    <div class="container stats-grid">
-      <div class="stat">
-        <span class="stat-num">15</span>
-        <span class="stat-label">years of track record</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">$2B</span>
-        <span class="stat-label">asset under management</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">13</span>
-        <span class="stat-label">investment professionals</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">97%</span>
-        <span class="stat-label">client retention rate</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FAMILY OFFICE CARDS ===================== -->
-  <section class="family-office" id="family-office">
-    <div class="container">
-      <div class="section-head">
-        <h2>Family Office.</h2>
-        <p class="section-sub">Dedicated executives and comprehensive support for families and partners.</p>
-      </div>
-
-      <div class="col-grid">
-        <article class="col">
-          <h3>Carpe Diem</h3>
-          <p>
-            We partner with you to manage challenges, bringing the rigor and expertise required to
-            unlocking endless possibilities. With the global reach and resources, we curate solutions
-            for where you are and where you want to be.
-          </p>
-        </article>
-        <article class="col">
-          <h3>Financial Stewardship</h3>
-          <p>
-            We serve as dedicated team providing our clients with long-term financial planning and
-            solutions for their needs, from complex wealth planning to more nuanced work in supporting
-            their family's core goals and values.
-          </p>
-        </article>
-        <article class="col">
-          <h3>Life and Legacy</h3>
-          <p>
-            We support your families and partners, build your legacy with holistics private wealth
-            planning and family office solutions.
-          </p>
-        </article>
-        <article class="col">
-          <h3>Private Fixer</h3>
-          <p>
-            We can act as an agent, broker, lawyer, protector, negotiator or lobbyist, ensuring
-            everything remains strictly confidential. We take care of problems you have, whatever they
-            may be.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== STRATEGIES AND FUNDS ===================== -->
-  <section class="strategies" id="strategies">
-    <div class="container">
-      <div class="section-head">
-        <h2>Strategies and Funds.</h2>
-        <p class="section-sub">
-          Skylar Kapital partner with visionaries transforming industries, manage our client's lives and
-          legacies, seek to deliver exceptional investment portfolios, invests directly alongside top-tier
-          management teams, entrepreneurs, and other institutional investors. Skylar is known for its
-          discreet operations and long-term investment strategy.
-        </p>
-      </div>
-
-      <div class="col-grid">
-        <article class="col">
-          <h3>Public Equity</h3>
-          <p>
-            We take a private equity approach to investing in public markets through M&amp;A and
-            non-recourse investment.
-          </p>
-          <p>
-            We make investment decisions with a long-term time horizon. This means we think like business
-            owners. Our decisions are informed by what we believe is right for our clients' portfolios.
-          </p>
-          <p class="note">
-            *) Currently, the non-recourse investment program is only available in the United Kingdom,
-            Singapore and Indonesia.
-          </p>
-        </article>
-
-        <article class="col">
-          <h3>Private Equity</h3>
-          <p>
-            Discover how Skylar Family Offices use private equity to enhance portfolio performance and
-            achieve strategic long-term growth goals.
-          </p>
-          <ul>
-            <li>Venture Capital Funds</li>
-            <li>Growth Equity Funds</li>
-            <li>Leverage Buyout (LBO)</li>
-            <li>Infrastructure Funds</li>
-            <li>Public-Private Partnership (PPP)</li>
-            <li>Fund of Funds</li>
-            <li>Distressed Private Equity</li>
-            <li>Mezzanine Capital</li>
-            <li>Secondaries</li>
-          </ul>
-        </article>
-
-        <article class="col">
-          <h3>Real Assets</h3>
-          <p>
-            We invest in tangible assets, seeking to deliver sustainable returns and long-term capital
-            growth to our clients through productive and sustainable forestry management, energy
-            transition, infrastructure, and real estate.
-          </p>
-          <p>
-            Skylar provide comprehensive asset management, property management, and industrial estate
-            development management.
-          </p>
-        </article>
-
-        <article class="col">
-          <h3>Impact</h3>
-          <p>Connecting, collaborating, and co-funding for greater impact.</p>
-          <p>
-            We partner with experts to help our community identify, vet, and fund innovative nonprofit
-            organizations and leaders working to find promising solutions.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== GLOBAL NETWORK ===================== -->
-  <section class="global" id="global">
-    <div class="container">
-      <div class="section-head">
-        <h2>A Global Network with Local Expertise</h2>
-        <p class="section-sub">
-          A wealth management structure that combines broad international reach with deep local knowledge
-          that enables families to benefit from global investment opportunities while ensuring compliance
-          and tailored solutions.
-        </p>
-      </div>
-
-      <div class="city-grid">
-        <article class="city-card">
-          <div class="city-img city-london" role="img" aria-label="London skyline"></div>
-          <div class="city-name">London</div>
-        </article>
-        <article class="city-card">
-          <div class="city-img city-singapore" role="img" aria-label="Singapore skyline"></div>
-          <div class="city-name">Singapore</div>
-        </article>
-        <article class="city-card">
-          <div class="city-img city-jakarta" role="img" aria-label="Jakarta skyline"></div>
-          <div class="city-name">Jakarta</div>
-        </article>
-        <article class="city-card">
-          <div class="city-img city-nyc" role="img" aria-label="New York City skyline"></div>
-          <div class="city-name">New York City</div>
-        </article>
-        <article class="city-card">
-          <div class="city-img city-dubai" role="img" aria-label="Dubai skyline"></div>
-          <div class="city-name">Dubai</div>
-        </article>
-        <article class="city-card">
-          <div class="city-img city-beijing" role="img" aria-label="Beijing skyline"></div>
-          <div class="city-name">Beijing</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== KEY CONTACTS ===================== -->
-  <section class="contacts" id="contacts">
-    <div class="container">
-      <h2 class="contacts-title">Key Contacts</h2>
-
-      <div class="contact-grid">
-        <article class="contact-card">
-          <div class="contact-photo contact-1" role="img" aria-label="Portrait of Konstantin"></div>
-          <h3>Konstantin</h3>
-          <p class="contact-role">Managing Director, Partner</p>
-          <a class="contact-email" href="mailto:konstantin@skylarkapital.com">konstantin@skylarkapital.com</a>
-        </article>
-        <article class="contact-card">
-          <div class="contact-photo contact-2" role="img" aria-label="Portrait of Alice Wu"></div>
-          <h3>Alice Wu</h3>
-          <p class="contact-role">Managing Director, Partner</p>
-          <a class="contact-email" href="mailto:alice.wu@skylarkapital.com">alice.wu@skylarkapital.com</a>
-        </article>
-        <article class="contact-card">
-          <div class="contact-photo contact-3" role="img" aria-label="Portrait of Katherine Halim"></div>
-          <h3>Katherine Halim</h3>
-          <p class="contact-role">Managing Director, Partner</p>
-          <a class="contact-email" href="mailto:katherine@skylarkapital.com">katherine@skylarkapital.com</a>
-        </article>
-        <article class="contact-card">
-          <div class="contact-photo contact-4" role="img" aria-label="Portrait of Aldi Wungkana"></div>
-          <h3>Aldi Wungkana</h3>
-          <p class="contact-role">Managing Director, Partner</p>
-          <a class="contact-email" href="mailto:aldi@skylarkapital.com">aldi@skylarkapital.com</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/skylarlogo.png" alt="" width="52" height="52" />
-        <div>
-          <span class="brand-name">SKYLAR</span>
-          <span class="brand-sub">Private Investment &amp; Family Office Group</span>
+  <main>
+    <!-- Opening. The camera moves into the crest panel until the panel becomes the page. -->
+    <section class="hero" id="top">
+      <div class="stage">
+        <picture class="scene">
+          <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="max(106vw, 80vh)"
+            srcset="assets/img/facade-m-900.webp 900w, assets/img/facade-m-1400.webp 1400w, assets/img/facade-m-2050.webp 2050w" />
+          <img src="assets/img/facade-2400.webp" sizes="max(100vw, 234vh)" fetchpriority="high" decoding="async"
+            srcset="assets/img/facade-1600.webp 1600w, assets/img/facade-2400.webp 2400w, assets/img/facade-3400.webp 3400w"
+            alt="A classical stone entrance at night, lit by lanterns and hung with navy panels" />
+        </picture>
+        <div class="shade"></div>
+        <div class="veil"></div>
+        <img class="crest" src="assets/img/crest.svg" width="1860" height="1413" alt="" />
+        <div class="hero__title">
+          <h1><span>100-year Mission,</span> <span>Achieving the Remarkable.</span></h1>
+          <p>Private Investment &amp; Family Office Group</p>
+        </div>
+        <div class="mission">
+          <p>Skylar is known for its discreet operations and long-term investment strategy, built on serving our client families for generations to come.</p>
         </div>
       </div>
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="#family-office">Family Office</a>
-        <a href="#strategies">Strategies and Funds</a>
-        <a href="#global">Global Network</a>
-        <a href="#contacts">Key Contacts</a>
-      </nav>
-      <p class="footer-legal">© <span id="year"></span> Skylar Kapital. Private Investment &amp; Family Office Group. All rights reserved.</p>
+    </section>
+
+    <!-- About -->
+    <section class="house bleed" id="house">
+      <picture class="bleed__img">
+        <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="112vw" srcset="assets/img/movement-m-720.webp 720w, assets/img/movement-m-1200.webp 1200w" />
+        <img src="assets/img/movement-1920.webp" sizes="max(112vw, 224vh)" loading="lazy" decoding="async"
+          srcset="assets/img/movement-1280.webp 1280w, assets/img/movement-1920.webp 1920w, assets/img/movement-2880.webp 2880w, assets/img/movement-3600.webp 3600w" alt="The brass gears of a mechanical clock" />
+      </picture>
+      <div class="house__text">
+        <h2>Since 1987</h2>
+        <div class="prose">
+          <p class="lead">Skylar Kapital is the private investment arm and family office of Skylar Group, managing a proprietary alternative investment portfolio dedicated to driving business growth in Indonesia and Southeast Asia.</p>
+          <p>Built upon a 100-year mission, we are part of a network of companies providing trusted financial solutions and strategic capital management since 1987.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Figures -->
+    <section class="figures stone" aria-label="Skylar Kapital in figures">
+      <div class="figures__main">
+        <p class="huge">$3B+</p>
+        <p>assets under management*</p>
+      </div>
+      <dl>
+        <div><dt>investors and partners</dt><dd>30+</dd></div>
+        <div><dt>investment professionals</dt><dd>13</dd></div>
+        <div><dt>client retention rate</dt><dd>97%</dd></div>
+      </dl>
+      <p class="figures__note">* The forward-looking AUM statement above is accurate as of April 2025.</p>
+    </section>
+
+    <!-- Family office -->
+    <section class="opener bleed" id="family-office">
+      <picture class="bleed__img">
+        <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="max(112vw, 90vh)" srcset="assets/img/library-m-720.webp 720w, assets/img/library-m-1200.webp 1200w" />
+        <img src="assets/img/library-1920.webp" sizes="max(112vw, 215vh)" loading="lazy" decoding="async"
+          srcset="assets/img/library-1280.webp 1280w, assets/img/library-1920.webp 1920w, assets/img/library-2880.webp 2880w, assets/img/library-3600.webp 3600w" alt="A private library at night with one lamp lit beside a leather armchair" />
+      </picture>
+      <div class="opener__text">
+        <h2>Family Office <span class="zh" lang="zh-Hans">家族办公室</span></h2>
+        <p>Dedicated executives and comprehensive support for families and partners.</p>
+      </div>
+    </section>
+
+    <section class="services" aria-label="Family office services">
+      <article class="service service--sail">
+        <figure><img src="assets/img/sail-1600.webp" sizes="(max-width: 860px) 206vw, 78vw" loading="lazy" decoding="async"
+          srcset="assets/img/sail-960.webp 960w, assets/img/sail-1600.webp 1600w, assets/img/sail-2400.webp 2400w" width="1600" height="900" alt="A sailing yacht on open water at first light" /></figure>
+        <div>
+          <h3>Seize the Day <span class="zh" lang="zh-Hans">把握光阴</span></h3>
+          <p>We partner with you to manage challenges, bringing the rigor and expertise required to unlock endless possibilities. With our global reach and resources, we curate solutions for where you are and where you want to be.</p>
+        </div>
+      </article>
+      <article class="service service--ledger">
+        <figure><img src="assets/img/ledger-1080.webp" sizes="(max-width: 860px) 98vw, 48vw" loading="lazy" decoding="async"
+          srcset="assets/img/ledger-640.webp 640w, assets/img/ledger-1080.webp 1080w, assets/img/ledger-1600.webp 1600w" width="1080" height="1352" alt="A navy leather ledger and fountain pen on a wooden desk" /></figure>
+        <div>
+          <h3>Financial Stewardship <span class="zh" lang="zh-Hans">财务管家</span></h3>
+          <p>We serve as a dedicated team, providing our clients with long-term financial planning and solutions for their needs, from complex wealth planning to more nuanced work in supporting their family’s core goals and values.</p>
+        </div>
+      </article>
+      <article class="service service--paper">
+        <figure><img src="assets/img/paper-1600.webp" sizes="(max-width: 860px) 165vw, 67vw" loading="lazy" decoding="async"
+          srcset="assets/img/paper-960.webp 960w, assets/img/paper-1600.webp 1600w, assets/img/paper-2400.webp 2400w" width="1600" height="900" alt="The Skylar crest pressed in silver foil on navy paper" /></figure>
+        <div>
+          <h3>Life and Legacy <span class="zh" lang="zh-Hans">人生与传承</span></h3>
+          <p>We support your families and partners, and build your legacy with holistic private wealth planning and family office solutions.</p>
+        </div>
+      </article>
+      <article class="service service--plaque">
+        <figure><img src="assets/img/plaque-1600.webp" sizes="(max-width: 860px) 165vw, 58vw" loading="lazy" decoding="async"
+          srcset="assets/img/plaque-960.webp 960w, assets/img/plaque-1600.webp 1600w, assets/img/plaque-2400.webp 2400w" width="1600" height="900" alt="A bronze Skylar plaque on a dark stone wall" /></figure>
+        <div>
+          <h3>Private Fixer <span class="zh" lang="zh-Hans">私人掮客</span></h3>
+          <p>We can act as an advisor, lawyer, agent-broker, protector, negotiator or lobbyist, ensuring everything remains strictly confidential. We take care of problems you have, whatever they may be.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Families and partners -->
+    <section class="circle stone">
+      <div class="circle__intro">
+        <h2>Comprehensive support for families and partners</h2>
+        <p>We serve as a dedicated team, providing our clients with long-term financial planning and solutions for their lifestyle needs, from complex wealth planning to more nuanced work in supporting their family’s core goals and values.</p>
+      </div>
+      <div class="circle__lists">
+        <div>
+          <h3>Families <span class="zh" lang="zh-Hans">家庭</span></h3>
+          <ul>
+            <li>Family businesses</li>
+            <li>Family offices</li>
+            <li>Foundations</li>
+            <li>UHNWI</li>
+            <li>Private Fixer</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Partners <span class="zh" lang="zh-Hans">合作伙伴</span></h3>
+          <ul class="two">
+            <li>Succession planning</li>
+            <li>Private equity specialists</li>
+            <li>Treasury experts</li>
+            <li>Capital markets</li>
+            <li>Insurers and Islamic finance</li>
+            <li>International tax advisers</li>
+            <li>Corporate financiers</li>
+            <li>Banks</li>
+            <li>Sharia advisors</li>
+            <li>Lawyers and advisors</li>
+          </ul>
+          <p>Accredited Tier 1 professional services providers, accredited by Skylar Kapital.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strategies and funds -->
+    <section class="public bleed" id="strategies">
+      <picture class="bleed__img">
+        <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="max(112vw, 108vh)" srcset="assets/img/tower-m-720.webp 720w, assets/img/tower-m-1200.webp 1200w" />
+        <img src="assets/img/tower-1920.webp" sizes="max(112vw, 250vh)" loading="lazy" decoding="async"
+          srcset="assets/img/tower-1280.webp 1280w, assets/img/tower-1920.webp 1920w, assets/img/tower-2880.webp 2880w, assets/img/tower-3600.webp 3600w" alt="An office tower at night with a few floors still lit" />
+      </picture>
+      <div class="public__head">
+        <h2>Strategies &amp; Funds <span class="zh" lang="zh-Hans">策略与基金</span></h2>
+      </div>
+      <div class="public__body">
+        <h3>Public Equity <span class="zh" lang="zh-Hans">公开股权投资</span></h3>
+        <div class="prose">
+          <p class="lead">We take a private equity approach to investing in public markets.</p>
+          <p>We take an active approach to engaging with our investee stakeholders, including management, shareholders, customers and suppliers. This enables us to capitalize on market inefficiencies and support a clear value creation plan aimed at meeting our investors’ needs.</p>
+          <p>We make investment decisions with a long-term time horizon. This means we think like business owners. Our decisions are informed by what we believe is right for our clients’ portfolios, as opposed to managing relative to a benchmark.</p>
+          <p class="fine">Currently, the non-recourse investment program is only available in the United Kingdom, Singapore and Indonesia.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="private" id="private-equity">
+      <h3 class="private__title">Private Equity <span class="zh" lang="zh-Hans">私募股权</span></h3>
+      <div class="triptych">
+        <article>
+          <img src="assets/img/prototype-1600.webp" sizes="(max-width: 860px) 178vw, min(180vh, 112vw)" loading="lazy" decoding="async"
+            srcset="assets/img/prototype-1080.webp 1080w, assets/img/prototype-1600.webp 1600w, assets/img/prototype-2200.webp 2200w" alt="A machined prototype on a workbench under a lamp" />
+          <div><h4>Venture Capital <span class="zh" lang="zh-Hans">风险投资</span></h4>
+          <p>Financing used to fund early-stage startups and new businesses. We invest in companies we believe have high growth potential.</p></div>
+        </article>
+        <article>
+          <img src="assets/img/foundry-1080.webp" sizes="(max-width: 860px) 100vw, max(34vw, min(80vh, 50vw))" loading="lazy" decoding="async"
+            srcset="assets/img/foundry-640.webp 640w, assets/img/foundry-1080.webp 1080w, assets/img/foundry-1600.webp 1600w" alt="Molten metal poured into a mould in a dark foundry" />
+          <div><h4>Growth Equity <span class="zh" lang="zh-Hans">成长股权</span></h4>
+          <p>Fundraising assistance through growth equity, also known as growth capital.</p></div>
+        </article>
+        <article>
+          <img src="assets/img/bridge-1600.webp" sizes="(max-width: 860px) 292vw, min(236vh, 146vw)" loading="lazy" decoding="async"
+            srcset="assets/img/bridge-960.webp 960w, assets/img/bridge-1600.webp 1600w, assets/img/bridge-2400.webp 2400w, assets/img/bridge-3200.webp 3200w" alt="A cable-stayed bridge over calm water at dusk" />
+          <div><h4>Infrastructure <span class="zh" lang="zh-Hans">基础设施</span></h4>
+          <p>We invest in projects, providing capital for infrastructure development like transportation, energy, or utilities, including public-private partnerships.</p></div>
+        </article>
+      </div>
+      <dl class="terms">
+        <div><dt>Leveraged Buyout <span class="zh" lang="zh-Hans">杠杆收购</span></dt><dd>Fund strategies that combine investment funds with borrowing: the buying company leverages creditors’ and investors’ money to afford larger buyouts.</dd></div>
+        <div><dt>Real Estate Private Equity <span class="zh" lang="zh-Hans">房地产私募股权</span></dt><dd>We invest in properties using different strategies: conservatively in low-risk rental properties offering stable, predictable income, and through other funds in land or speculative development deals, which offer high return potential and greater risk.</dd></div>
+        <div><dt>Distressed Private Equity <span class="zh" lang="zh-Hans">困境私募股权基金</span></dt><dd>Specializing in lending to companies in financial crisis. The purpose is to take control of the business during the bankruptcy or restructuring process, buy it at a lower purchase price, then work to turn the company around and sell it.</dd></div>
+        <div><dt>Mezzanine Capital <span class="zh" lang="zh-Hans">夹层资本</span></dt><dd>Funds that act as an intermediary between debt financing and equity capital raising, used to raise funds for specific projects.</dd></div>
+        <div><dt>Fund of Funds <span class="zh" lang="zh-Hans">母基金</span></dt><dd>A fund that raises capital from investors, acts as an investor and buys into a portfolio of other private equity funds.</dd></div>
+        <div><dt>Secondaries <span class="zh" lang="zh-Hans">二级市场</span></dt><dd>We buy investments in a fund. The investment period is five years; the years after that are the harvesting period, during which investors can sell their investments.</dd></div>
+      </dl>
+    </section>
+
+    <section class="assets bleed" id="real-assets">
+      <picture class="bleed__img">
+        <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="112vw" srcset="assets/img/highlands-m-720.webp 720w, assets/img/highlands-m-1200.webp 1200w" />
+        <img src="assets/img/highlands-1920.webp" sizes="max(112vw, 260vh)" loading="lazy" decoding="async"
+          srcset="assets/img/highlands-1280.webp 1280w, assets/img/highlands-1920.webp 1920w, assets/img/highlands-2880.webp 2880w, assets/img/highlands-3600.webp 3600w" alt="Tea terraces and a volcano in the highlands at dawn" />
+      </picture>
+      <div class="assets__head">
+        <h3>Real Assets <span class="zh" lang="zh-Hans">实物资产</span></h3>
+        <p>We invest in tangible assets, seeking to provide clients with sustainable yield and long-term capital growth, through sustainable forestry management, energy transition, infrastructure, and real estate.</p>
+      </div>
+      <dl class="assets__list">
+        <div><dt>Asset Management <span class="zh" lang="zh-Hans">资产管理</span></dt><dd>Delivering best practices and maximizing asset value through our integrated property and asset management services.</dd></div>
+        <div><dt>Development Management <span class="zh" lang="zh-Hans">开发管理</span></dt><dd>Realizing the best value for property developers and landowners by covering every phase of the development project.</dd></div>
+        <div><dt>Property Management <span class="zh" lang="zh-Hans">物业管理</span></dt><dd>Property management that is essential to the management of estate assets, reducing risk and improving tenant retention.</dd></div>
+      </dl>
+    </section>
+
+    <section class="advisory bleed" id="advisory">
+      <picture class="bleed__img">
+        <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="112vw" srcset="assets/img/boardroom-m-720.webp 720w, assets/img/boardroom-m-1200.webp 1200w" />
+        <img src="assets/img/boardroom-1920.webp" sizes="max(112vw, 290vh)" loading="lazy" decoding="async"
+          srcset="assets/img/boardroom-1280.webp 1280w, assets/img/boardroom-1920.webp 1920w, assets/img/boardroom-2880.webp 2880w, assets/img/boardroom-3600.webp 3600w" alt="An empty boardroom above a city at blue hour" />
+      </picture>
+      <div class="advisory__text">
+        <h3>Beyond capital</h3>
+        <p>Skylar Kapital delivers specialized corporate advisory services to maximize value for our portfolio companies. We focus primarily on accelerating financial and operational restructurings, executing corporate turnarounds, and securing strategic fundraising across regional markets.</p>
+      </div>
+      <div class="advisory__text">
+        <h3>Impact</h3>
+        <p>Connecting, collaborating, and co-funding for greater impact. We partner with experts to help our community identify, vet, and fund innovative nonprofit organizations and leaders working to find promising solutions.</p>
+      </div>
+    </section>
+
+    <!-- Global network -->
+    <section class="global bleed" id="global">
+      <picture class="bleed__img">
+        <source media="(max-aspect-ratio: 4/5)" type="image/webp" sizes="112vw" srcset="assets/img/jakarta-m-720.webp 720w, assets/img/jakarta-m-1200.webp 1200w" />
+        <img src="assets/img/jakarta-1920.webp" sizes="max(112vw, 262vh)" loading="lazy" decoding="async"
+          srcset="assets/img/jakarta-1280.webp 1280w, assets/img/jakarta-1920.webp 1920w, assets/img/jakarta-2880.webp 2880w, assets/img/jakarta-3600.webp 3600w" alt="Jakarta at night from above, its avenues lit in gold" />
+      </picture>
+      <div class="global__head">
+        <h2>A Global Network with Local Expertise</h2>
+        <p>Broad international reach with deep local knowledge, enabling families to benefit from global investment opportunities while ensuring compliance and tailored solutions.</p>
+      </div>
+      <ul class="cities" id="cities">
+        <li data-tz="Asia/Jakarta">Jakarta <time></time></li>
+        <li data-tz="Asia/Singapore">Singapore <time></time></li>
+        <li data-tz="Asia/Hong_Kong">Hong Kong <time></time></li>
+        <li data-tz="Asia/Dubai">Dubai <time></time></li>
+        <li data-tz="Europe/Zurich">Geneva <time></time></li>
+        <li data-tz="Europe/London">London <time></time></li>
+        <li data-tz="America/Tortola">BVI <time></time></li>
+        <li data-tz="America/New_York">New York City <time></time></li>
+        <li data-tz="America/Panama">Panama <time></time></li>
+      </ul>
+    </section>
+
+    <!-- Contacts -->
+    <section class="contacts stone" id="contacts">
+      <div class="contacts__text">
+        <h2>Request an introduction</h2>
+        <p><a class="big-mail" href="mailto:info@skylarkapital.com?subject=Request%20an%20introduction">info@skylarkapital.com</a></p>
+        <h3>Key contacts</h3>
+        <ul>
+          <li><strong>Konstantin</strong><span>Managing Director, Partner</span><a href="mailto:konstantin@skylarkapital.com">konstantin@skylarkapital.com</a></li>
+          <li><strong>Alice Wu</strong><span>Managing Director, Partner</span><a href="mailto:alice.wu@skylarkapital.com">alice.wu@skylarkapital.com</a></li>
+          <li><strong>Katherine Halim</strong><span>Managing Director, Partner</span><a href="mailto:katherine@skylarkapital.com">katherine@skylarkapital.com</a></li>
+          <li><strong>Aldi Wungkana</strong><span>Managing Director, Partner</span><a href="mailto:aldi@skylarkapital.com">aldi@skylarkapital.com</a></li>
+        </ul>
+      </div>
+      <figure><img src="assets/img/portal-1080.webp" sizes="(max-width: 860px) 116vw, max(49vw, 94vh)" loading="lazy" decoding="async"
+        srcset="assets/img/portal-640.webp 640w, assets/img/portal-1080.webp 1080w, assets/img/portal-1600.webp 1600w, assets/img/portal-2200.webp 2200w" width="1080" height="1352" alt="A tall dark door between two fluted columns, in black and white" /></figure>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <img class="foot__crest" src="assets/img/crest.svg" width="1860" height="1413" alt="Skylar crest" loading="lazy" />
+    <p class="foot__line">We have a 100-year mission, built on serving our client families for generations to come, achieving the remarkable.</p>
+    <nav aria-label="Footer">
+      <a href="#family-office">Family Office</a>
+      <a href="#strategies">Strategies &amp; Funds</a>
+      <a href="#global">Global Network</a>
+      <a href="#contacts">Key Contacts</a>
+    </nav>
+    <div class="foot__legal">
+      <p>The Skylar Kapital name, and all trademarks and logos displayed on this website, are owned by Skylar Group. The unauthorized use of any trademark displayed on this website is strictly prohibited. Skylar Kapital is not an investment adviser, is not registered as an investment adviser and does not seek, solicit or accept investment advisory clients or provide investment advice to third party investors.</p>
+      <p>© <span id="year">2026</span> Skylar Kapital. All rights reserved.</p>
     </div>
   </footer>
 
